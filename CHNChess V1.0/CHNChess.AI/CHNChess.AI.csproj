@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{235642AB-62CE-4112-AB65-77AF416996F6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CHNChess.AI</RootNamespace>
+    <AssemblyName>CHNChess.AI</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\AI_Evaluate.cs" />
+    <Compile Include="Classes\AI_ScoreList.cs" />
+    <Compile Include="Classes\AI_Search.cs" />
+    <Compile Include="Classes\ChessBoard.cs" />
+    <Compile Include="Classes\ChessBook.cs" />
+    <Compile Include="Classes\ChessMan.cs" />
+    <Compile Include="Classes\ChessManual.cs" />
+    <Compile Include="Classes\ChessRules.cs" />
+    <Compile Include="Classes\Game.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Resource.Designer.cs">
+      <DependentUpon>Resource.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resource.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resource.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ChessBook.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resource\B_jiang.png" />
+    <Content Include="Resource\Sound_Click.wav" />
+    <Content Include="Resource\Sound_Move.wav" />
+    <EmbeddedResource Include="Resource\R_xiang.png" />
+    <EmbeddedResource Include="Resource\R_shuai.png" />
+    <EmbeddedResource Include="Resource\R_shi.png" />
+    <EmbeddedResource Include="Resource\R_pao.png" />
+    <EmbeddedResource Include="Resource\R_ma.png" />
+    <EmbeddedResource Include="Resource\R_jv.png" />
+    <EmbeddedResource Include="Resource\R_bing.png" />
+    <EmbeddedResource Include="Resource\Hint.png" />
+    <EmbeddedResource Include="Resource\ChessBoard.png" />
+    <EmbeddedResource Include="Resource\B_zu.png" />
+    <EmbeddedResource Include="Resource\B_xiang.png" />
+    <EmbeddedResource Include="Resource\B_shi.png" />
+    <EmbeddedResource Include="Resource\B_pao.png" />
+    <EmbeddedResource Include="Resource\B_ma.png" />
+    <EmbeddedResource Include="Resource\B_jv.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

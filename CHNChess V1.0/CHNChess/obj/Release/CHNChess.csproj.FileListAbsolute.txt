@@ -1,0 +1,14 @@
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\bin\Release\ChessBook.mdb
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\bin\Release\CHNChess.exe
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\bin\Release\CHNChess.pdb
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\bin\Release\CHNChess.AI.dll
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\bin\Release\CHNChess.AI.pdb
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.csprojResolveAssemblyReference.cache
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.About.resources
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.Loading.resources
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.Main.resources
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.Option.resources
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.Properties.Resources.resources
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.csproj.GenerateResource.Cache
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.exe
+F:\【工作资料】\【软件开发项目】\【软件开发作品】\CHNChess象棋\CHNChess V1.0\CHNChess\obj\Release\CHNChess.pdb
